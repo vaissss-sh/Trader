@@ -1,3 +1,6 @@
+## HOW TO RUN 
+streamlit run dashboard.py
+
 # Quantitative Trader Analysis & Modeling 
 
 ## Project Objective
